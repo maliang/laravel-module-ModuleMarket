@@ -1,0 +1,24 @@
+{
+    "name": "ModuleMarket",
+    "alias": "modulemarket",
+    "description": "模块市场，提供模块管理、分类、版本、下载、评分、开发者入驻功能",
+    "keywords": ["module", "market", "store", "plugin"],
+    "version": "1.0.0",
+    "type": "core",
+    "priority": 5,
+    "source": "core",
+    "market_id": null,
+    "repository": null,
+    "requires": ["Member", "Commerce", "Payment"],
+    "license": {
+        "type": "free",
+        "key": null,
+        "domains": null,
+        "expires_at": null
+    },
+    "providers": [
+        "Modules\\ModuleMarket\\Providers\\ModuleMarketServiceProvider",
+        "Modules\\ModuleMarket\\Providers\\RouteServiceProvider"
+    ],
+    "files": []
+}
